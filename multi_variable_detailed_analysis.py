@@ -37,7 +37,8 @@ print(monthly.to_string())
 # Create separate subplots
 fig, axes = plt.subplots(
     5, 1,
-    figsize=(13, 16)
+    figsize=(14, 20), 
+    constrained_layout=True
 )
 
 for i, column in enumerate(columns):
@@ -56,7 +57,7 @@ for i, column in enumerate(columns):
 
 plt.suptitle(
     "Detailed Monthly Trends of HHS and CBP Variables - 2025",
-    fontsize=15
+    fontsize=16
 )
 
 plt.tight_layout()
