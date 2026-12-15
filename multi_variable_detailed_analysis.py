@@ -37,10 +37,10 @@ print(monthly.to_string())
 # Create separate subplots
 fig, axes = plt.subplots(
     5, 1,
-    figsize=(15, 24), 
+    figsize=(15, 28), 
 )
 fig.subplots_adjust(
-    hspace=0.8,
+    hspace=1.2,
     top=0.93,
     bottom=0.05,
 )
@@ -53,7 +53,7 @@ for i, column in enumerate(columns):
         marker="o"
     )
 
-    axes[i].set_title(column)
+    axes[i].set_title(column,fontsize=10,pad=15,loc="left")
     axes[i].set_xlabel("Month")
     axes[i].set_ylabel("Average Count")
     axes[i].set_xticks(range(1, 13))
@@ -61,7 +61,9 @@ for i, column in enumerate(columns):
 
 plt.suptitle(
     "Detailed Monthly Trends of HHS and CBP Variables - 2025",
-    fontsize=16
+    fontsize=16,
+    fontweight='bold',
+    y=0.99
 )
 
 plt.tight_layout()
