@@ -37,8 +37,12 @@ print(monthly.to_string())
 # Create separate subplots
 fig, axes = plt.subplots(
     5, 1,
-    figsize=(14, 20), 
-    constrained_layout=True
+    figsize=(15, 24), 
+)
+fig.subplots_adjust(
+    hspace=0.8,
+    top=0.93,
+    bottom=0.05,
 )
 
 for i, column in enumerate(columns):
