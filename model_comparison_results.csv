@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Baseline,10.2681,14.0905,0.9935
+Random Forest,64.3759,89.4098,0.7386
+Gradient Boosting,85.8105,108.1872,0.6173
